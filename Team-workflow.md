@@ -11,7 +11,6 @@
 - Use a separate branch for each task, created from an up-to-date main.
 - Name branches `<issue-number>-<short-description>`, for example:
   `42-electron-foundation`.
-- Use the GitHub issue number, not the Project board row number.
 - Keep changes focused on the task.
 
 ### Pull requests
