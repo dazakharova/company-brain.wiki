@@ -12,7 +12,7 @@
 - Name branches `<issue-number>-<short-description>`, for example:
   `42-electron-foundation`.
 - Keep changes focused on the task.
-
+- Include `Closes #<issue-number>` in the PR description when the PR completes the task, for example `Closes #42`. This links the PR to the issue and automatically closes it when merged into `main`.
 ### Pull requests
 
 - All changes to main go through a pull request. Do not push directly to main.
