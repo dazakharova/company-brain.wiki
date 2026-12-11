@@ -1,6 +1,6 @@
 # Company Brain — Design
 
-Design reference based on concept v0.2 (30 November 2026). Mockups use fictional data and describe the intended interface; they do not represent fully implemented screens.
+Mockups use fictional data and describe the intended interface; they do not represent fully implemented screens.
 
 ## Interface
 
