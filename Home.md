@@ -6,5 +6,6 @@ Project information and team documentation for Company Brain.
 - [Development setup](https://github.com/dazakharova/company-brain/wiki/Development-plan)
 - [Team workflow](https://github.com/dazakharova/company-brain/wiki/Team-workflow)
 - [Database design](https://github.com/dazakharova/company-brain/wiki/Database-design)
+- [Data import and model](https://github.com/dazakharova/company-brain/wiki/Data-import-and-model)
 
 
